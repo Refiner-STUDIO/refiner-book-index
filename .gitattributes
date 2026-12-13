@@ -1,0 +1,5 @@
+catalog.json -text
+catalog.md -text
+*.py -text
+*.md -text
+
